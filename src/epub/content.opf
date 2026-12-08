@@ -38,12 +38,12 @@
 		<meta property="file-as" refines="#fulltitle">Look Homeward, Angel</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Mountain life--Fiction</dc:subject>
-		<dc:subject id="subject-2">Boys--Fiction</dc:subject>
-		<dc:subject id="subject-3">North Carolina--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008107235</meta>
+		<dc:subject id="subject-2">Boys--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2007101907</meta>
+		<dc:subject id="subject-3">North Carolina--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008108376</meta>
 		<meta property="schema:genre">Fiction</meta>
